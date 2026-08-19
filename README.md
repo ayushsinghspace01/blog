@@ -5,7 +5,7 @@ Hiring a digital marketing agency is one of those decisions that's easy to get w
 
 2. Can they connect channels, or do they think in silos? SEO, paid ads, social, email, and content perform best when they reinforce each other organic content feeding retargeting, paid data informing SEO, social warming up an email list. Agencies that treat each channel as a separate island leave a lot of performance on the table. Integration is where the compounding happens.
 
-3. Is their reporting built around your money metrics? Ask what a monthly report looks like. If it's a wall of impressions and clicks, be cautious. You want to see cost per lead, conversion rate, ROAS, and pipeline influence the numbers your CFO cares about. Reviewing the shortlists and comparisons of the digital marketing agencies in India is a useful sanity check on what strong, outcome-focused work actually looks like before you commit.
+3. Is their reporting built around your money metrics? Ask what a monthly report looks like. If it's a wall of impressions and clicks, be cautious. You want to see cost per lead, conversion rate, ROAS, and pipeline influence the numbers your CFO cares about. Reviewing the shortlists and comparisons of the [digital marketing agencies in India](https://spacebar.in/best-digital-marketing-agencies-in-india/)is a useful sanity check on what strong, outcome-focused work actually looks like before you commit.
 
 4. Who actually does the work? Agencies love to send their sharpest people to the pitch, then hand your account to juniors. Ask directly: who runs my account day to day, and how much senior oversight do they get? The answer tells you a lot about the quality you'll really receive.
 
